@@ -1,19 +1,11 @@
-You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
-
-```json
-"require": {
-    "rlacerda83/recommendation-system-service": "@dev"
-}
-```
-
-Or you can run the `composer require` command from your terminal.
+Clone the repository and run composer install!
 
 ```
-composer require rlacerda83/recommendation-system-service:@dev
+git clone https://github.com/rlacerda83/recommendation-system-service.git
 ```
 
-> At this time the package is still in a developmental stage and as such does not have a **stable** release.
-> You may need to set your `minimum-stability` to `dev`.
-
+```
+composer install
+```
 
 [Configuration →](https://github.com/rlacerda83/recommendation-system-service/wiki/Configuration)
