@@ -30,7 +30,7 @@
     API_VENDOR=app
     API_PREFIX=api
     API_VERSION=v1
-    API_NAME=Shipment
+    API_NAME=Recommendation service
     API_CONDITIONAL_REQUEST=false
     API_STRICT=false
     API_DEFAULT_FORMAT=json
